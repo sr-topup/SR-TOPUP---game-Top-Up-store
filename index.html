@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#211235">
+  <title>SR TOPUP - Game Top Up Store</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background: #120b1d;
+    }
+    header {
+      padding: 18px 20px;
+      background: #211235;
+      border-bottom: 1px solid #493064;
+    }
+    .logo { font-size: 24px; font-weight: 800; letter-spacing: 1px; }
+    .logo span, .hero h1 span { color: #c39aff; }
+    main { width: min(920px, 100%); margin: auto; padding: 22px 16px; }
+    .hero {
+      padding: 30px 22px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #39205a, #201331);
+      border: 1px solid #684596;
+    }
+    .eyebrow { color: #d5baff; font-size: 12px; font-weight: bold; letter-spacing: 2px; }
+    .hero h1 { margin: 12px 0; font-size: clamp(30px, 8vw, 48px); }
+    .hero p { color: #e4d9f2; line-height: 1.6; }
+    h2 { margin-top: 30px; }
+    .games {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .game {
+      padding: 18px 12px;
+      color: white;
+      text-align: left;
+      border: 1px solid #65458a;
+      border-radius: 14px;
+      background: #28183a;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .game small { display: block; margin-top: 7px; color: #cbb6e4; font-weight: normal; }
+    .note {
+      margin-top: 24px;
+      padding: 16px;
+      border-radius: 12px;
+      background: #211735;
+      color: #d9cbe9;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+    footer { padding: 24px 16px; text-align: center; color: #aa98bd; font-size: 13px; }
+    @media (min-width: 650px) { .games { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">SR <span>TOPUP</span></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">WELCOME TO SR TOPUP</div>
+      <h1>TOP UP GAME<br><span>MUDAH & CEPAT</span></h1>
+      <p>Temukan kebutuhan gaming favoritmu di SR TOPUP.</p>
+    </section>
+
+    <section>
+      <h2>Pilih Game Favorit</h2>
+      <div class="games">
+        <button class="game" type="button">Mobile Legends<small>Diamond</small></button>
+        <button class="game" type="button">Free Fire<small>Diamond</small></button>
+        <button class="game" type="button">PUBG Mobile<small>UC</small></button>
+        <button class="game" type="button">FC Mobile<small>FC Points</small></button>
+      </div>
+    </section>
+
+    <div class="note">
+      <strong>SR TOPUP sedang dibangun.</strong><br>
+      Ini adalah halaman awal/desain contoh. Pemesanan, pembayaran, dan pengiriman top up belum aktif.
+    </div>
+  </main>
+
+  <footer>© 2026 SR TOPUP. All rights reserved.</footer>
+</body>
+</html>
